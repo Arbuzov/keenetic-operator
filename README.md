@@ -4,7 +4,7 @@ A Kubernetes operator that keeps DNS host records and KeenDNS web-app publicatio
 on a **Keenetic router** in sync with your cluster's Ingresses — GitOps-native,
 level-triggered, self-healing.
 
-![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)
+![Go](https://img.shields.io/badge/Go-1.27-00ADD8?logo=go&logoColor=white)
 ![Kubebuilder](https://img.shields.io/badge/Kubebuilder-v4-326CE5?logo=kubernetes&logoColor=white)
 ![controller-runtime](https://img.shields.io/badge/controller--runtime-informational)
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
@@ -306,7 +306,7 @@ with `up` and `controller_runtime_reconcile_errors_total`.
 
 ## Development
 
-Verified against **Go 1.26**, **Kubebuilder v4.15**, **golangci-lint v2.12**.
+Verified against **Go 1.27**, **Kubebuilder v4.15**, **golangci-lint v2.16**.
 
 ```bash
 make test           # unit + envtest
