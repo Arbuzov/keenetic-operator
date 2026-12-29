@@ -11,7 +11,7 @@ require (
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.38.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
-	sigs.k8s.io/controller-runtime v0.25.1-0.20261218201948-2d47743cb31c
+	sigs.k8s.io/controller-runtime v0.25.1-0.20261228095620-b9db1f1c40dc
 )
 
 require (
