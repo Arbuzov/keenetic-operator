@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # Released 0.25.x targets Kubernetes 0.37, not the 0.38 used here.
+      - dependency-name: sigs.k8s.io/controller-runtime
+        versions: [">= 0.25.0, < 0.26.0"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
